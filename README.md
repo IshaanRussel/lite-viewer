@@ -1,5 +1,7 @@
 # Universal Viewer Lite
 
+https://ishaanrussel.github.io/lite-viewer/
+
 A lightweight browser-based file viewer for documents, media and more. Open local files without an account or file upload. Libraries are fetched only when a supported format needs them.
 
 **Current version:** 1.0.3  
